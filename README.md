@@ -24,6 +24,7 @@ L'exemple utilisé dans le code a été généré de la façon suivante : on dé
 
 L'exemple généré est alors le tableau $[100, 99, 98, 99, 98, 98, 96, 96, 97, 95, 98, 91, 92, 90, 94, 85, 86, 87, 89, 88, 85, 90, 81, 86, 90, 89, 99, 77, 81, 71, 70, 69, 98, 93, 70, 81, 72, 66, 62, 72, 100, 70, 69, 66, 92, 70, 55, 64, 64, 53, 98, 63, 64, 66, 48, 82, 61, 79, 45, 59, 72, 65, 65, 60, 46, 94, 51, 37, 98, 77, 84, 47, 83, 84, 66, 80, 61, 23, 58, 79, 60, 37, 29, 99, 51, 34, 42, 58, 14, 88, 54, 25, 54, 50, 66, 19, 44, 26, 42, 90]$
 Voici une représentation graphique :
+
 ![](https://github.com/DisqueColvert46/regression/blob/main/exemple.png)
 
 On veut obtenir la droite qui représente le mieux ce nuage de points, c'est-à-dire un vecteur de couple (abscisse x, ordonnée y) avec x parcourant les entiers de $0$ à $99$, et $y = ax + b$ avec $a$ et $b$ réels fixés. Ainsi, on traduit le problème matriciellement par $AX=B$ avec
@@ -36,15 +37,18 @@ $A = \begin{pmatrix} 0 & 1 \\
 
 Pour la méthode des moindres carrés, avec l'exemple et les valeurs de précision inscrites dans le code, on obtient $X = (-0.518272,97.234474)$.
 Voici une représentation graphique :
-![](https://github.com/DisqueColvert46/regression/blob/main/moindres_carres.png)
+
+![](https://github.com/DisqueColvert46/regression/blob/main/moindres_carre.png)
 
 
 
 Pour la méthode de descente par gradient, avec l'exemple et les valeurs de précision inscrites dans le code, on obtient $X = (-0.512607, 96.858696)$.
 Voici une représentation graphique :
+
 ![](https://github.com/DisqueColvert46/regression/blob/main/descente_gradient.png)
 
 Les deux droites ensembles :
+
 ![](https://github.com/DisqueColvert46/regression/blob/main/resultats.png)
 
 Les programmes ont été compilé par `gcc .\moindres_carre.c -o mc.exe` et `gcc .\descente_gradient.c -o dg.exe`
